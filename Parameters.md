@@ -7,6 +7,7 @@ Parameter Name | Parameter Type | Parameter Description
 MovementSpeed | `float` | How fast the player is moving
 MovingForward | `bool` | If the player is moving forward
 IsWalking | `bool` | If the player is walking
+IsSprinting | `bool` | If the player is running
 IsExhausted | `bool` | If the player is out of stamina
 IsJumping | `bool` | If the player is jumping
 IsFallingFromJump | `bool` | If the player is falling after jumping
@@ -19,4 +20,11 @@ IsSinking | `bool` | If the player is sinking
 IsUnderwater | `bool` | If the player is underwater
 UsingJetpack | `bool` | If the player is using a jetpack
 DisablingJetpackControls | `bool` | If the player is disabling a jetpack
-CurrentEmote | `int` | The emote number being played by the player
+IsDead | `bool` | If the player is dead
+IsControlled | `bool` | If the player is being controlled (such as by Comedy)
+IsClimbing | `bool` | If the player is climbing a ladder
+HoldingTwoHandedItem | `bool` | If the player is holding a two-handed item
+CanEmote | `bool` | If the player is allowed to emote
+Emote | `int` | The emote number being played by the player
+ReelingUp | `bool` | If the player is reeling an item up (such as a shovel)
+Grabbing | `bool` | If the player is currently holding an item
