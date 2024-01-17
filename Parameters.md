@@ -28,3 +28,5 @@ CanEmote | `bool` | If the player is allowed to emote
 Emote | `int` | The emote number being played by the player
 ReelingUp | `bool` | If the player is reeling an item up (such as a shovel)
 Grabbing | `bool` | If the player is currently holding an item
+Level | `int` | The player's current level
+HasBeta | `bool` | If the player has a beta badge
