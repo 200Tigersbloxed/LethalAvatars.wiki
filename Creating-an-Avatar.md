@@ -41,8 +41,9 @@ With the Avatar component created, fill out all the required components listed
 > [!WARNING]
 > There are restrictions for Transform references
 > 1. The `Viewpoint` Transform **MUST** be a child of the Head bone
-> 2. The `Small Item Grab` Transform **MUST** be a descendant of either wrist/hand
-> 3. The `Big Item Grab` Transform **MUST** be a descendant of either wrist/hand
+> 2. The `Small Item Grab` Transform *should* be a descendant of either wrist/hand
+> 3. The `Big Item Grab` Transform *should* be a descendant of either wrist/hand
+>     + It could also be the Chest
 
 Filling out the information on your Avatar is not required, but recommended, since it's an easy way to distinguish your Avatar from other installed ones.
 
